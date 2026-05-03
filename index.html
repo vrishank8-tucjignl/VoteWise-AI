@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>VoteWise AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🗳️ VoteWise AI - Your Election Assistant</h1>
+    <p>Your Smart Election Guide</p>
+
+    <!-- Mode Buttons -->
+    <div class="buttons">
+      <button onclick="quickAsk('beginner')">Beginner Guide</button>
+      <button onclick="quickAsk('timeline')">Election Timeline</button>
+      <button onclick="quickAsk('evm')">About EVM</button>
+    </div>
+
+    <!-- Chat Box -->
+    <div id="chatbox" class="chatbox"></div>
+
+    <!-- Input -->
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="Ask something...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
